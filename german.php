@@ -1,5 +1,5 @@
 <?php
-// German extension, https://github.com/annaesvensson/yellow-language/tree/main/translations/german
+// German extension, https://github.com/annaesvensson/yellow-german
 
 class YellowGerman {
     const VERSION = "1.0.5";
