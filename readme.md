@@ -10,9 +10,9 @@ Deutsche Sprache. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 ## Wie man eine Sprache anpasst
 
-Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.ini` gespeichert. Du kannst diese Datei beliebig ändern und auch deine eigenen Spracheinstellungen hinzufügen, beispielsweise Bildunterschriften. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
+Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.ini` gespeichert. Du kannst diese Datei beliebig ändern und auch deine eigenen Spracheinstellungen hinzufügen, beispielsweise Bildunterschriften. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
 
-Die Standardsprache wird in den [Systemeinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`. [Weitere Informationen zu Sprachen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-eine-sprache-anpasst).
+Die Standardsprache wird in den [Systemeinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`. [Weitere Informationen zu Sprachen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-sprachen-anpasst).
 
 ## Danksagung
 
