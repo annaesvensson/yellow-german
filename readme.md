@@ -1,4 +1,4 @@
-# German 1.0.5
+# German 1.0.6
 
 Deutsche Sprache. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 

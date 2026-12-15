@@ -2,7 +2,7 @@
 // German extension, https://github.com/annaesvensson/yellow-german
 
 class YellowGerman {
-    const VERSION = "1.0.5";
+    const VERSION = "1.0.6";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -44,7 +44,6 @@ class YellowGerman {
             "ContactStatusInvalid: Bitte eine gültige E-Mail angeben.",
             "ContactStatusReview: Bitte entferne Links aus der Nachricht.",
             "ContactStatusDone: Nachricht wurde versandt. Vielen Dank!",
-            "CopenhagenDescription: Copenhagen ist ein schönes Theme. Erweiterung für Yellow.",
             "CoreDescription: Kernfunktionalität deiner Webseite. Erweiterung für Yellow.",
             "CoreNavigation: Haupt",
             "CorePagination: Seitenwechsel",
@@ -213,14 +212,12 @@ class YellowGerman {
             "EditMenuLogout: Abmelden",
             "EditYellowUrl: https://github.com/annaesvensson/yellow",
             "EditYellowHelpUrl: https://mayberg.se/yellow-content-management-system",
-            "EmojiDescription: Jede Menge Emoji. Erweiterung für Yellow.",
             "EnglishDescription: Englische Sprache. Erweiterung für Yellow.",
             "FeedDescription: Feed mit letzten Änderungen. Erweiterung für Yellow.",
             "FrenchDescription: Französische Sprache. Erweiterung für Yellow.",
             "GalleryDescription: Bildergalerie mit Popup. Erweiterung für Yellow.",
             "GenerateDescription: Statische Webseite generieren. Erweiterung für Yellow.",
             "GermanDescription: Deutsche Sprache. Erweiterung für Yellow.",
-            "HelpDescription: Dokumentation der Grundlagen. Erweiterung für Yellow.",
             "HighlightDescription: Codeblöcke hervorheben. Erweiterung für Yellow.",
             "HungarianDescription: Ungarische Sprache. Erweiterung für Yellow.",
             "IconDescription: Icons und Symbole. Erweiterung für Yellow.",
@@ -236,7 +233,7 @@ class YellowGerman {
             "InstallExtensionWiki: Kleines Wiki",
             "InstallButton: Installieren",
             "InstallHomeTitle: Startseite",
-            "InstallHomeText: [image photo.jpg Beispiel rounded]\\n\\n[edit - Du kannst diese Seite bearbeiten] oder einen Texteditor benutzen. [Hilfe finden](https://mayberg.se/yellow-content-management-system).",
+            "InstallHomeText: [image photo.jpg Beispiel]\\n\\n[edit - Du kannst diese Seite bearbeiten] oder einen Texteditor benutzen.",
             "InstallDefaultTitle: Seite",
             "InstallDefaultText: Dies ist eine neue Seite.",
             "InstallBlogTitle: Blogseite",
