@@ -2,7 +2,7 @@
 // German extension, https://github.com/annaesvensson/yellow-german
 
 class YellowGerman {
-    const VERSION = "1.0.6";
+    const VERSION = "1.0.7";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -74,6 +74,7 @@ class YellowGerman {
             "DraftDescription: Unterstützung für Entwurfsseiten. Erweiterung für Yellow.",
             "DraftPageError: Bitte melde dich an.",
             "EditDescription: Webseite im Webbrowser bearbeiten. Erweiterung für Yellow.",
+            "EditDefaultLabel: Bearbeiten",
             "EditLoginTitle: Willkommen",
             "EditLoginEmail: E-Mail:",
             "EditLoginPassword: Kennwort:",
