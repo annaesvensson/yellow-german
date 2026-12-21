@@ -231,6 +231,8 @@ class YellowGerman {
             "InstallBlogText: Dies ist eine neue Blogseite.",
             "InstallWikiTitle: Wikiseite",
             "InstallWikiText: Dies ist eine neue Wikiseite.",
+            "InstallFooterTitle: Fußzeile",
+            "InstallFooterText: Copyright © Yellow",
             "InstallExampleImage: Das ist ein Beispielbild",
             "ItalianDescription: Italienische Sprache. Erweiterung für Yellow.",
             "MaintainDescription: Erweiterungen erstellen, verbessern und pflegen. Erweiterung für Yellow.",
